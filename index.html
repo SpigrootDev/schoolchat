@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="utf-8">
+  <title>Hardware-Tilbud.dk</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+     <!-- Header with Company name and search functionality -->
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#">Hardware<span>-Tilbud.dk</span></a>
+      <input id="q" type="search" placeholder="Søg efter produkter" aria-label="Søg efter produkter">
+      <button class="cart" id="cart">Kurv (<span id="count">0</span>)</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <!-- Company Introduction -->
+    <section class="hero">
+      <h1>Computerudstyr til fair priser</h1>
+      <p>Grafikkort, processorer, hukommelse og tilbehør. Hurtig levering og dansk kundeservice.</p>
+    </section>
+    <!-- Product Categories -->
+    <div class="tabs" id="tabs"></div>
+    <!-- Product Grid -->
+    <div class="grid" id="grid"></div>
+  </main>
+  <!-- Footer with Company Information and Newsletter Signup -->
+  <footer>
+    <div class="wrap">
+      <span>Handelsbetingelser · Levering · Returnering · Privatlivspolitik</span>
+      <form id="news" novalidate>
+        <input id="email" type="email" placeholder="Din e-mail" aria-label="Din e-mail">
+        <button>Få tilbud</button>
+      </form>
+      <p id="msg" role="status"></p>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>
